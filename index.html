@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Barber Balanc – rodinný barber shop, Praha-Libuš</title>
+<meta name="description" content="Rodinný barber shop v Praze-Libuši. Střih, vousy, relax péče. Online rezervace, parkování zdarma, káva nebo drink v ceně.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="demo-bar">Návrh nového webu (ukázka). Fotografie jsou ilustrační, rezervace vede na váš skutečný Noona.</div>
+
+<header class="top" id="top">
+  <a class="logo" href="#top">BAL<span>A</span>NC<small>barbershop</small></a>
+  <nav class="nav" id="nav">
+    <a href="#sluzby">Služby</a>
+    <a href="#novinky">Novinky</a>
+    <a href="#tym">Tým</a>
+    <a href="#kontakt">Kontakt</a>
+  </nav>
+  <a class="btn small" href="https://noona.app/cs/barberbalanc" target="_blank" rel="noopener">Rezervace</a>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+</header>
+
+<section class="hero">
+  <div class="hero-inner">
+    <p class="eyebrow">Rodinný barber shop · Praha-Libuš</p>
+    <h1>Víc než jen<br>účes a vousy</h1>
+    <p class="lead">Precizní střih, péče o vousy a chvíle klidu s kávou nebo drinkem v ceně. Termín si vyberete online za 30 sekund.</p>
+    <div class="hero-cta">
+      <a class="btn" href="https://noona.app/cs/barberbalanc" target="_blank" rel="noopener">Rezervovat termín</a>
+      <a class="btn ghost" href="#sluzby">Ceník</a>
+    </div>
+    <p class="promo"><b>−10 %</b> na první návštěvu při online rezervaci</p>
+  </div>
+  <ul class="hero-facts">
+    <li><b>4,8 ★</b><span>hodnocení Google</span></li>
+    <li><b>Po–Pá 9–20</b><span>So 10–18</span></li>
+    <li><b>Parkování</b><span>zdarma u vchodu</span></li>
+  </ul>
+</section>
+
+<section class="perks">
+  <div><b>Drink v ceně</b><span>Káva, nealko i alko ke každé službě</span></div>
+  <div><b>Master Barber nebo Barber</b><span>Vyberte si zkušenost i cenu</span></div>
+  <div><b>Pro malé gentlemany</b><span>Diplom za první stříhání</span></div>
+  <div><b>Kosmetika v ceně</b><span>Krém, kolínská, hot towel</span></div>
+</section>
+
+<main>
+  <section class="section" id="sluzby">
+    <div class="section-head">
+      <p class="eyebrow">Ceník platný do 31. 12. 2026</p>
+      <h2>Služby</h2>
+      <div class="toggle" role="tablist" aria-label="Úroveň barbera">
+        <button role="tab" class="active" data-level="master" aria-selected="true">Master Barber</button>
+        <button role="tab" data-level="barber" aria-selected="false">Barber</button>
+      </div>
+      <p class="toggle-note" id="levelNote">Master Barber: dlouholetá praxe, soutěže, školí další barbery.</p>
+    </div>
+    <div class="services" id="services"></div>
+    <div class="extras">
+      <h3>Doplňkové služby</h3>
+      <ul>
+        <li><span>Depilace voskem: nos, meziobočí, uši</span><b>100 Kč</b></li>
+        <li><span>Masáž hlavy · 15 min</span><b>250 Kč</b></li>
+        <li><span>Čistá harmonie: slupovací a relaxační maska · 15 min</span><b>290 Kč</b></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section dark" id="novinky">
+    <div class="section-head">
+      <p class="eyebrow">Novinky a výhody</p>
+      <h2>Proč se vracet</h2>
+    </div>
+    <div class="news">
+      <article class="card highlight">
+        <span class="tag">Vánoce</span>
+        <h3>Dárkový poukaz</h3>
+        <p>Dárek, který má styl. Poukaz koupíte na recepci nebo online. Při uplatnění předložte voucher.</p>
+        <a class="link" href="https://noona.app/cs/barberbalanc" target="_blank" rel="noopener">Koupit poukaz →</a>
+      </article>
+      <article class="card">
+        <span class="tag">Balíček</span>
+        <h3>Táta a syn</h3>
+        <p>Společný čas ve dvou. Barber střih + Junior od <b>1 090 Kč</b>, kompletní péče + Junior od <b>1 390 Kč</b>. Malý gentleman dostane diplom se svým jménem.</p>
+        <a class="link" href="https://noona.app/cs/barberbalanc" target="_blank" rel="noopener">Rezervovat pro dva →</a>
+      </article>
+      <article class="card">
+        <span class="tag">Věrnost</span>
+        <h3>Čím častěji, tím levněji</h3>
+        <ul class="loyalty">
+          <li><span>Každý týden</span><b>−20 %</b></li>
+          <li><span>Po dvou týdnech</span><b>−10 %</b></li>
+          <li><span>Po třech týdnech</span><b>−5 %</b></li>
+          <li><span>1× měsíčně na IMMORTAL</span><b>−50 %</b></li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section class="section about">
+    <div class="about-img" role="img" aria-label="Interiér barber shopu"></div>
+    <div class="about-text">
+      <p class="eyebrow">O nás</p>
+      <h2>Vítejte v Balanc</h2>
+      <p>Rodinný barber shop, kde se styl potkává s pohodou. Nejde nám jen o to, abyste vypadali skvěle, ale abyste se tak i cítili. Čeká vás profesionální péče, rada na míru a atmosféra, která vás přivítá jako starého přítele.</p>
+      <blockquote>„Přijďte se s námi podělit o svůj příběh.“<cite>Jan „Hosťa“ Hostinský, zakladatel</cite></blockquote>
+    </div>
+  </section>
+
+  <section class="section" id="tym">
+    <div class="section-head">
+      <p class="eyebrow">Kdo vás bude stříhat</p>
+      <h2>Náš tým</h2>
+    </div>
+    <div class="team">
+      <article class="member"><div class="avatar">S</div><h3>Sára „Sarah“</h3><p class="role">Master Barber · 7 let praxe</p><p>Školí nové barbery. Precizní střih a přirozený rozhovor v křesle.</p></article>
+      <article class="member"><div class="avatar">L</div><h3>Lukáš „Luke“</h3><p class="role">Master Barber · 8+ let praxe</p><p>Medailista z barber soutěží, ve kterých dál pokračuje.</p></article>
+      <article class="member"><div class="avatar">J</div><h3>Jimy „Jirka“</h3><p class="role">Barber · 5 let praxe</p><p>Kreativní střihy s důrazem na detail, které dodají sebevědomí.</p></article>
+      <article class="member"><div class="avatar">I</div><h3>Ivan „Hanz“</h3><p class="role">Vedoucí směny · Barber</p><p>Klidný pod tlakem, cit pro detail a individuální přístup.</p></article>
+    </div>
+  </section>
+
+  <section class="gallery" aria-label="Galerie">
+    <div style="background-image:url('https://images.unsplash.com/photo-1517832606299-7ae9b720a186?w=800&q=70')"></div>
+    <div style="background-image:url('https://images.unsplash.com/photo-1599351431202-1e0f0137899a?w=800&q=70')"></div>
+    <div style="background-image:url('https://images.unsplash.com/photo-1621605815971-fbc98d665033?w=800&q=70')"></div>
+    <div style="background-image:url('https://images.unsplash.com/photo-1657105052497-f996284ffff8?w=800&q=70')"></div>
+  </section>
+
+  <section class="section contact" id="kontakt">
+    <div class="contact-info">
+      <p class="eyebrow">Kontakt</p>
+      <h2>Kde nás najdete</h2>
+      <p class="addr">Novodvorská 1070/4<br>142 00 Praha 4 – Libuš</p>
+      <p><a class="phone" href="tel:+420775060101">+420 775 060 101</a></p>
+      <p class="open-now" id="openNow"></p>
+      <table class="hours">
+        <tr data-days="1,2,3,4,5"><td>Pondělí–Pátek</td><td>9:00–20:00</td></tr>
+        <tr data-days="6"><td>Sobota</td><td>10:00–18:00</td></tr>
+        <tr data-days="0"><td>Neděle</td><td>Zavřeno</td></tr>
+      </table>
+      <div class="ways">
+        <div class="tabs" role="tablist">
+          <button role="tab" class="active" data-way="car">Auto</button>
+          <button role="tab" data-way="bus">MHD</button>
+        </div>
+        <p data-panel="car">Parkování zdarma hned vedle: menší parkoviště vpravo, větší vlevo, další místa naproti u Novodvorské.</p>
+        <p data-panel="bus" hidden>Zastávka <b>Přírodní</b>, pár minut pěšky. Z metra Kačerov (C) bus 196, ze Smíchovského nádraží (B) bus 190.</p>
+      </div>
+      <a class="btn" href="https://noona.app/cs/barberbalanc" target="_blank" rel="noopener">Rezervovat termín</a>
+    </div>
+    <iframe class="map" title="Mapa: Novodvorská 1070/4, Praha" loading="lazy" src="https://www.google.com/maps?q=Novodvorsk%C3%A1%201070%2F4%2C%20Praha&output=embed"></iframe>
+  </section>
+</main>
+
+<footer class="footer">
+  <a class="logo" href="#top">BAL<span>A</span>NC</a>
+  <p>Novodvorská 1070/4, Praha · +420 775 060 101</p>
+  <p class="muted">© <span id="year"></span> Barber Balanc</p>
+</footer>
+
+<a class="mobile-cta" href="https://noona.app/cs/barberbalanc" target="_blank" rel="noopener">Rezervovat termín · −10 % poprvé</a>
+
+<script src="app.js"></script>
+</body>
+</html>
