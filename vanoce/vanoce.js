@@ -19,6 +19,25 @@
   }
 })();
 
+// Gift bow on every voucher card
+(function bows() {
+  const svg = `<svg viewBox="0 0 64 46" aria-hidden="true">
+    <path class="tail" d="M29 25 L20 44 L25.5 41.5 L28 46 L34 27 Z"/>
+    <path class="tail" d="M35 25 L44 44 L38.5 41.5 L36 46 L30 27 Z"/>
+    <path class="loop" d="M32 23 C22 5, 3 5, 5 19 C7 32, 22 31, 32 23 Z"/>
+    <path class="loop" d="M32 23 C42 5, 61 5, 59 19 C57 32, 42 31, 32 23 Z"/>
+    <path class="loop-in" d="M30 22 C23 12, 12 12, 12 19 C13 25, 22 25, 30 22 Z"/>
+    <path class="loop-in" d="M34 22 C41 12, 52 12, 52 19 C51 25, 42 25, 34 22 Z"/>
+    <rect class="knot" x="27" y="17.5" width="10" height="11" rx="3.5"/>
+  </svg>`;
+  document.querySelectorAll(".voucher").forEach((card) => {
+    const bow = document.createElement("span");
+    bow.className = "bow";
+    bow.innerHTML = svg;
+    card.prepend(bow);
+  });
+})();
+
 // Garland: sagging wire with bulbs, rebuilt on resize
 (function garland() {
   const box = document.getElementById("garland");
