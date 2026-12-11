@@ -21,6 +21,7 @@ h2 { font-size: clamp(2.6rem, 6vw, 4rem); }
 h3 { font-size: 1.6rem; }
 
 .demo-bar { background: var(--brass); color: var(--ink); text-align: center; font-size: .8rem; padding: 6px 12px; font-weight: 500; }
+.demo-bar a { color: var(--ink); font-weight: 600; }
 
 /* Header */
 .top { position: sticky; top: 0; z-index: 20; display: flex; align-items: center; gap: 28px; padding: 14px clamp(16px, 4vw, 48px); background: rgba(14, 14, 14, .92); backdrop-filter: blur(8px); color: var(--bone); }

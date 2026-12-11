@@ -1,0 +1,47 @@
+/* Christmas variant: extends ../style.css */
+.xmas .demo-bar a { color: var(--ink); font-weight: 600; }
+
+.xmas .hero {
+  background: radial-gradient(ellipse at 80% 20%, rgba(200,161,101,.25), transparent 55%),
+    linear-gradient(90deg, rgba(14,14,14,.93) 0%, rgba(14,14,14,.7) 55%, rgba(20,14,8,.45) 100%),
+    url("https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=1800&q=75") center/cover, var(--ink);
+  overflow: hidden;
+}
+.snow { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.hero-inner, .hero-facts { position: relative; z-index: 1; }
+
+.section-lead { max-width: 560px; margin: 14px 0 0; color: var(--muted); }
+.section.dark .section-lead { color: rgba(244,240,232,.7); }
+
+/* Vouchers */
+.vouchers { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.voucher { position: relative; background: var(--ink-2); border: 1px solid rgba(244,240,232,.12); border-radius: var(--radius); padding: 26px 24px 22px; display: flex; flex-direction: column; gap: 12px; overflow: hidden; }
+.voucher::after { content: ""; position: absolute; top: 0; bottom: 0; right: 26px; width: 10px; background: linear-gradient(180deg, var(--brass), var(--brass-dark)); opacity: .55; }
+.voucher.featured { background: linear-gradient(155deg, #2a2116, var(--ink-2) 70%); border-color: rgba(200,161,101,.5); }
+.voucher h3 { padding-right: 34px; }
+.voucher p { margin: 0; color: rgba(244,240,232,.75); font-size: .93rem; padding-right: 24px; }
+.voucher-foot { display: flex; justify-content: space-between; align-items: baseline; margin-top: auto; padding-top: 12px; padding-right: 34px; border-top: 1px dashed rgba(244,240,232,.18); }
+.voucher .price { color: var(--brass); }
+.voucher .link { white-space: nowrap; }
+
+.steps { list-style: none; counter-reset: step; padding: 0; margin: 44px 0 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.steps li { counter-increment: step; display: flex; flex-direction: column; gap: 4px; padding-top: 18px; border-top: 1px solid rgba(244,240,232,.15); }
+.steps li::before { content: "0" counter(step); font-family: var(--display); font-size: 2.2rem; color: var(--brass); line-height: 1; margin-bottom: 6px; }
+.steps span { color: rgba(244,240,232,.7); font-size: .93rem; }
+
+/* Holidays */
+.holidays { background: var(--bone); }
+.holiday-hours { max-width: 520px; }
+.holiday-hours td.todo { color: var(--muted); font-style: italic; }
+
+@media (max-width: 960px) {
+  .vouchers { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 720px) {
+  .xmas .hero {
+    background: radial-gradient(ellipse at 70% 10%, rgba(200,161,101,.25), transparent 60%),
+      linear-gradient(180deg, rgba(14,14,14,.45) 0%, rgba(14,14,14,.72) 45%, rgba(14,14,14,.93) 100%),
+      url("https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=1000&q=75") 60% center/cover, var(--ink);
+  }
+  .vouchers, .steps { grid-template-columns: 1fr; }
+}

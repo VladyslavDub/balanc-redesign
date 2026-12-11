@@ -21,6 +21,10 @@ python3 -m http.server 8000
 - Live "open now / closed" status and today's hours highlighted
 - Responsive, mobile-first layout, no dependencies (plain HTML, CSS and JavaScript)
 
+## Christmas variant
+
+`vanoce/` is a seasonal version of the same site that reuses the base styles and script: gift vouchers first (prices from the shop's Noona page), a countdown to Christmas Eve, holiday opening hours (to be confirmed with the owner), light canvas snow in the hero (off with reduced motion and when the hero is off screen). Both versions link to each other in the top bar.
+
 ## Author
 
 Vladyslav Dub

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Barber Balanc – dárkové poukazy pod stromeček</title>
+<meta name="description" content="Darujte styl pod stromeček: dárkové poukazy do rodinného barber shopu Balanc v Praze. Koupíte je online nebo na recepci.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=3">
+<link rel="stylesheet" href="vanoce.css?v=1">
+</head>
+<body class="xmas">
+<div class="demo-bar" id="top">Vánoční verze návrhu (ukázka) · <a href="../">Běžná verze</a></div>
+
+<header class="top">
+  <a class="logo" href="#top">BAL<span>A</span>NC<small>barbershop</small></a>
+  <nav class="nav" id="nav">
+    <a href="#poukazy">Poukazy</a>
+    <a href="#svatky">Svátky</a>
+    <a href="#sluzby">Služby</a>
+    <a href="#kontakt">Kontakt</a>
+  </nav>
+  <a class="btn small" href="https://noona.app/cs/barberbalanc#vouchers" target="_blank" rel="noopener">Koupit poukaz</a>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+</header>
+
+<section class="hero">
+  <canvas class="snow" id="snow" aria-hidden="true"></canvas>
+  <div class="hero-inner">
+    <p class="eyebrow">Vánoce 2026 · Barber Balanc</p>
+    <h1>Darujte styl<br>pod stromeček</h1>
+    <p class="lead">Dárkový poukaz do našeho barber shopu: střih, vousy nebo relax s masáží a drinkem v ceně. Koupíte ho online za pár minut nebo u nás na recepci.</p>
+    <div class="hero-cta" id="heroCta">
+      <a class="btn" href="https://noona.app/cs/barberbalanc#vouchers" target="_blank" rel="noopener">Koupit dárkový poukaz</a>
+      <a class="btn ghost" href="https://noona.app/cs/barberbalanc" target="_blank" rel="noopener">Rezervovat termín</a>
+    </div>
+    <p class="promo">Stihněte to: <b id="countdown">do Štědrého dne zbývá …</b></p>
+  </div>
+  <ul class="hero-facts">
+    <li><b>Poukaz online</b><span>i na recepci</span></li>
+    <li><b>Od 590 Kč</b><span>úprava vousů</span></li>
+    <li><b>Táta a syn</b><span>dárek pro dva</span></li>
+  </ul>
+</section>
+
+<main>
+  <section class="section dark" id="poukazy">
+    <div class="section-head">
+      <p class="eyebrow">Dárkové poukazy</p>
+      <h2>Vyberte dárek</h2>
+      <p class="section-lead">Oblíbené poukazy z naší nabídky. Další najdete na Noona, kde je zaplatíte online.</p>
+    </div>
+    <div class="vouchers">
+      <article class="voucher featured">
+        <span class="tag">Nejoblíbenější</span>
+        <h3>Relax Barber Balanc klasik</h3>
+        <p>Střih s masáží hlavy a obličeje, černá slupovací a relaxační maska a malý dárek. 75 minut klidu.</p>
+        <div class="voucher-foot"><span class="price">od 1 290 Kč</span><a class="link" href="https://noona.app/cs/barberbalanc#vouchers" target="_blank" rel="noopener">Koupit →</a></div>
+      </article>
+      <article class="voucher">
+        <span class="tag">Premium</span>
+        <h3>Relax Barber Balanc komplet</h3>
+        <p>Vlasy i vousy s masáží hlavy a obličeje, dvě masky a malý dárek. 90 minut péče.</p>
+        <div class="voucher-foot"><span class="price">od 1 690 Kč</span><a class="link" href="https://noona.app/cs/barberbalanc#vouchers" target="_blank" rel="noopener">Koupit →</a></div>
+      </article>
+      <article class="voucher">
+        <span class="tag">Pro dva</span>
+        <h3>Táta a syn</h3>
+        <p>Barber střih pro tátu a Junior střih pro syna. Malý gentleman dostane diplom se svým jménem.</p>
+        <div class="voucher-foot"><span class="price">1 290 Kč</span><a class="link" href="https://noona.app/cs/barberbalanc#vouchers" target="_blank" rel="noopener">Koupit →</a></div>
+      </article>
+      <article class="voucher">
+        <span class="tag">Malý dárek</span>
+        <h3>Úprava vousů</h3>
+        <p>Úprava strojkem i nůžkami, zaholení kontur břitvou, kosmetika a drink v ceně.</p>
+        <div class="voucher-foot"><span class="price">590 Kč</span><a class="link" href="https://noona.app/cs/barberbalanc#vouchers" target="_blank" rel="noopener">Koupit →</a></div>
+      </article>
+    </div>
+
+    <ol class="steps">
+      <li><b>Vyberte poukaz</b><span>Online na Noona nebo u nás na recepci.</span></li>
+      <li><b>Zaplaťte</b><span>Online, nebo přímo u nás na recepci.</span></li>
+      <li><b>Dejte pod stromeček</b><span>Při uplatnění stačí předložit voucher.</span></li>
+    </ol>
+  </section>
+
+  <section class="section holidays" id="svatky">
+    <div class="section-head">
+      <p class="eyebrow">Otevírací doba o svátcích</p>
+      <h2>Kdy jsme tu pro vás</h2>
+      <p class="section-lead">Před svátky se termíny rychle plní. Rezervujte si střih s předstihem, ať jste na Štědrý den v pohodě.</p>
+    </div>
+    <table class="hours holiday-hours">
+      <tr><td>Do 23. 12. běžně</td><td><span class="nowrap">Po–Pá 9–20</span><br><span class="nowrap">So 10–18</span></td></tr>
+      <tr><td>24. 12. Štědrý den</td><td class="todo">upřesníme</td></tr>
+      <tr><td>25.–26. 12.</td><td class="todo">upřesníme</td></tr>
+      <tr><td>31. 12. Silvestr</td><td class="todo">upřesníme</td></tr>
+      <tr><td>1. 1. Nový rok</td><td class="todo">upřesníme</td></tr>
+    </table>
+    <a class="btn" href="https://noona.app/cs/barberbalanc" target="_blank" rel="noopener">Rezervovat termín před svátky</a>
+  </section>
+
+  <section class="section" id="sluzby">
+    <div class="section-head">
+      <p class="eyebrow">Ceník platný do 31. 12. 2026</p>
+      <h2>Služby</h2>
+      <div class="toggle" role="tablist" aria-label="Úroveň barbera">
+        <button role="tab" class="active" data-level="master" aria-selected="true">Master Barber</button>
+        <button role="tab" data-level="barber" aria-selected="false">Barber</button>
+      </div>
+      <p class="toggle-note" id="levelNote">Master Barber: dlouholetá praxe, soutěže, školí další barbery.</p>
+    </div>
+    <div class="services" id="services"></div>
+  </section>
+
+  <section class="section about">
+    <div class="about-img" role="img" aria-label="Interiér barber shopu"></div>
+    <div class="about-text">
+      <p class="eyebrow">PF 2027</p>
+      <h2>Děkujeme za rok s vámi</h2>
+      <p>Rodinný barber shop, kde se styl potkává s pohodou. Děkujeme za každý příběh, který jste k nám letos přinesli, a těšíme se na další v novém roce.</p>
+      <blockquote>„Přijďte se s námi podělit o svůj příběh.“<cite>Jan „Hosťa“ Hostinský a tým Balanc</cite></blockquote>
+    </div>
+  </section>
+
+  <section class="section contact" id="kontakt">
+    <div class="contact-info">
+      <p class="eyebrow">Kontakt</p>
+      <h2>Kde nás najdete</h2>
+      <p class="addr">Novodvorská 1070/4<br>142 00 Praha</p>
+      <p><a class="phone" href="tel:+420775060101">+420 775 060 101</a></p>
+      <p class="open-now" id="openNow"></p>
+      <table class="hours">
+        <tr data-days="1,2,3,4,5"><td>Pondělí–Pátek</td><td>9:00–20:00</td></tr>
+        <tr data-days="6"><td>Sobota</td><td>10:00–18:00</td></tr>
+        <tr data-days="0"><td>Neděle</td><td>Zavřeno</td></tr>
+      </table>
+      <div class="ways">
+        <div class="tabs" role="tablist">
+          <button role="tab" class="active" data-way="car">Auto</button>
+          <button role="tab" data-way="bus">MHD</button>
+        </div>
+        <p data-panel="car">Parkování zdarma hned vedle: menší parkoviště vpravo, větší vlevo, další místa naproti u Novodvorské.</p>
+        <p data-panel="bus" hidden>Zastávka <b>Přírodní</b>, pár minut pěšky. Z metra Kačerov (C) bus 196, ze Smíchovského nádraží (B) bus 190.</p>
+      </div>
+      <a class="btn" href="https://noona.app/cs/barberbalanc" target="_blank" rel="noopener">Rezervovat termín</a>
+    </div>
+    <iframe class="map" title="Mapa: Novodvorská 1070/4, Praha" loading="lazy" src="https://www.google.com/maps?q=Novodvorsk%C3%A1%201070%2F4%2C%20Praha&hl=cs&output=embed"></iframe>
+  </section>
+</main>
+
+<footer class="footer">
+  <a class="logo" href="#top">BAL<span>A</span>NC</a>
+  <p><span class="nowrap">Novodvorská 1070/4, Praha</span> · <a class="nowrap" href="tel:+420775060101">+420 775 060 101</a></p>
+  <p class="muted">© <span id="year"></span> Barber Balanc · Veselé Vánoce</p>
+</footer>
+
+<a class="mobile-cta" href="https://noona.app/cs/barberbalanc#vouchers" target="_blank" rel="noopener">Koupit dárkový poukaz</a>
+
+<script src="../app.js?v=3"></script>
+<script src="vanoce.js?v=1"></script>
+</body>
+</html>

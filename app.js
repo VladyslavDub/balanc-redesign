@@ -73,7 +73,7 @@ function updateOpenState() {
   const day = now.getDay();
   const mins = now.getHours() * 60 + now.getMinutes();
   const hours = { 1: [540, 1200], 2: [540, 1200], 3: [540, 1200], 4: [540, 1200], 5: [540, 1200], 6: [600, 1080] };
-  document.querySelectorAll(".hours tr").forEach((tr) => {
+  document.querySelectorAll(".hours tr[data-days]").forEach((tr) => {
     tr.classList.toggle("today", tr.dataset.days.split(",").includes(String(day)));
   });
   const el = document.getElementById("openNow");
