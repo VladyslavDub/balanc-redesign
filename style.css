@@ -20,11 +20,12 @@ h1, h2, h3 { font-family: var(--display); font-weight: 400; letter-spacing: .02e
 h2 { font-size: clamp(2.6rem, 6vw, 4rem); }
 h3 { font-size: 1.6rem; }
 
-.demo-bar { background: var(--brass); color: var(--ink); text-align: center; font-size: .8rem; padding: 6px 12px; font-weight: 500; }
+.demo-bar { background: var(--brass); color: var(--ink); text-align: center; font-size: .8rem; line-height: 20px; padding: 6px 12px; font-weight: 500; }
 .demo-bar a { color: var(--ink); font-weight: 600; }
 
 /* Header */
-.top { position: sticky; top: 0; z-index: 20; display: flex; align-items: center; gap: 28px; padding: 14px clamp(16px, 4vw, 48px); background: rgba(14, 14, 14, .92); backdrop-filter: blur(8px); color: var(--bone); }
+/* Whole-pixel height + 1px shadow in header colour: no light seam under the sticky header after scrolling */
+.top { position: sticky; top: 0; z-index: 20; display: flex; align-items: center; gap: 28px; height: 72px; padding: 0 clamp(16px, 4vw, 48px); background: rgba(14, 14, 14, .92); backdrop-filter: blur(8px); color: var(--bone); box-shadow: 0 1px 0 #0e0e0e; }
 .logo { font-family: var(--display); font-size: 2rem; letter-spacing: .12em; text-decoration: none; line-height: 1; display: flex; align-items: baseline; }
 .logo span { color: var(--brass); }
 .logo small { font-family: var(--body); font-size: .62rem; letter-spacing: .3em; text-transform: uppercase; color: var(--muted); margin-left: 10px; }
@@ -166,7 +167,7 @@ cite { display: block; font-family: var(--body); font-style: normal; font-size: 
 }
 
 @media (max-width: 720px) {
-  .top { gap: 12px; }
+  .top { gap: 12px; height: 64px; }
   .logo small { display: none; }
   .top .btn.small { display: none; }
   .burger { display: block; margin-left: auto; }
