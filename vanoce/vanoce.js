@@ -19,6 +19,66 @@
   }
 })();
 
+// Garland: sagging wire with bulbs, rebuilt on resize
+(function garland() {
+  const box = document.getElementById("garland");
+  if (!box) return;
+  const NS = "http://www.w3.org/2000/svg";
+  const COLORS = ["#e8c27a", "#fff1d6", "#c8503f", "#e8c27a", "#6f9a6a", "#fff1d6"];
+
+  function build() {
+    const w = box.clientWidth;
+    const h = 26;
+    const span = w < 500 ? 90 : 130;            // distance between hanging points
+    const spans = Math.max(2, Math.round(w / span));
+    const step = w / spans;
+    const sag = 12;
+    const perSpan = w < 500 ? 3 : 4;            // bulbs per span
+
+    const svg = document.createElementNS(NS, "svg");
+    svg.setAttribute("viewBox", `0 0 ${w} ${h}`);
+    svg.setAttribute("preserveAspectRatio", "none");
+
+    let d = `M0 2`;
+    for (let i = 0; i < spans; i++) {
+      const x0 = i * step, x1 = x0 + step;
+      d += ` Q${x0 + step / 2} ${2 + sag * 2} ${x1} 2`;
+    }
+    const wire = document.createElementNS(NS, "path");
+    wire.setAttribute("class", "wire");
+    wire.setAttribute("d", d);
+    svg.appendChild(wire);
+
+    let n = 0;
+    for (let i = 0; i < spans; i++) {
+      for (let k = 1; k <= perSpan; k++) {
+        const t = k / (perSpan + 1);
+        const x = i * step + t * step;
+        const y = 2 + 2 * (1 - t) * t * sag * 2;  // point on the quadratic curve
+        const g = document.createElementNS(NS, "g");
+        g.setAttribute("class", "bulb");
+        g.style.setProperty("--c", COLORS[n % COLORS.length]);
+        g.style.animationDelay = `${(n * 0.35) % 2.8}s`;
+        const cap = document.createElementNS(NS, "rect");
+        cap.setAttribute("class", "cap");
+        cap.setAttribute("x", x - 1.8); cap.setAttribute("y", y - 1);
+        cap.setAttribute("width", 3.6); cap.setAttribute("height", 3);
+        const bulb = document.createElementNS(NS, "ellipse");
+        bulb.setAttribute("cx", x); bulb.setAttribute("cy", y + 6);
+        bulb.setAttribute("rx", 3); bulb.setAttribute("ry", 4.4);
+        g.append(cap, bulb);
+        svg.appendChild(g);
+        n++;
+      }
+    }
+    box.replaceChildren(svg);
+  }
+
+  let t;
+  window.addEventListener("resize", () => { clearTimeout(t); t = setTimeout(build, 150); });
+  build();
+})();
+
 // Snow: lightweight canvas, off when the user prefers reduced motion
 (function snow() {
   const canvas = document.getElementById("snow");
