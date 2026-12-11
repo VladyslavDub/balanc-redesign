@@ -5,7 +5,7 @@ const SERVICES = [
   { name: "Barber střih", master: 790, barber: 690, time: "30–45 min",
     desc: "Konzultace, střih nůžkami i strojkem, kontury a obočí, mytí a styling." },
   { name: "Kompletní péče", master: 1250, barber: 1050, time: "60 min", badge: "Nejoblíbenější",
-    desc: "Vlasy i vousy: střih, úprava vousů, zaholení kontur břitvou, depilace voskem, hot towel." },
+    desc: "Vlasy i vousy: střih, úprava vousů, zaholení kontur břitvou, depilace voskem, hot towel na přání." },
   { name: "Relax klasik", master: 1390, barber: 1290, time: "75 min",
     desc: "Střih s masáží hlavy a obličeje, černá slupovací a relaxační maska, malý dárek." },
   { name: "Relax komplet", master: 1890, barber: 1690, time: "90 min", badge: "Premium",
@@ -79,12 +79,36 @@ function updateOpenState() {
   const el = document.getElementById("openNow");
   const h = hours[day];
   const isOpen = h && mins >= h[0] && mins < h[1];
+  const hhmm = (m) => `${Math.floor(m / 60)}:${String(m % 60).padStart(2, "0")}`;
   el.className = "open-now " + (isOpen ? "open" : "closed");
-  el.textContent = isOpen
-    ? `Teď otevřeno · zavíráme v ${Math.floor(h[1] / 60)}:00`
-    : "Teď zavřeno · rezervovat můžete online kdykoli";
+  if (isOpen) {
+    el.textContent = `Teď otevřeno · zavíráme v ${hhmm(h[1])}`;
+  } else if (h && mins < h[0]) {
+    el.textContent = `Teď zavřeno · otevíráme dnes v ${hhmm(h[0])}`;
+  } else {
+    // Find the next opening day
+    const names = ["v neděli", "v pondělí", "v úterý", "ve středu", "ve čtvrtek", "v pátek", "v sobotu"];
+    let next = (day + 1) % 7;
+    while (!hours[next]) next = (next + 1) % 7;
+    const when = next === (day + 1) % 7 ? "zítra" : names[next];
+    el.textContent = `Teď zavřeno · otevíráme ${when} v ${hhmm(hours[next][0])}`;
+  }
 }
 updateOpenState();
+setInterval(updateOpenState, 60000);
+
+// Logo: always scroll to the very top
+document.querySelectorAll('a.logo').forEach((a) => a.addEventListener("click", (e) => {
+  e.preventDefault();
+  window.scrollTo({ top: 0, behavior: "smooth" });
+  history.replaceState(null, "", location.pathname);
+}));
+
+// Mobile: show the fixed booking bar only after the hero buttons scroll out of view
+const mobileCta = document.querySelector(".mobile-cta");
+new IntersectionObserver(([entry]) => {
+  mobileCta.classList.toggle("show", !entry.isIntersecting && entry.boundingClientRect.top < 0);
+}).observe(document.getElementById("heroCta"));
 
 // Mobile menu
 const burger = document.getElementById("burger");
